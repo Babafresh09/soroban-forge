@@ -16,6 +16,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES_DIR = ROOT / "templates"
 OUT_PATH = ROOT / "docs" / "template-catalogue.md"
